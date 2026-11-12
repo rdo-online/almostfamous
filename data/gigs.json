@@ -165,6 +165,39 @@
     "private": false
   },
   {
+    "id": "2027-05-21",
+    "date": "2027-05-21",
+    "time": "7:00 PM",
+    "venue": "Royal Canadian Legion, Branch 101",
+    "city": "Etobicoke",
+    "address": "3850 Lake Shore Blvd W, Etobicoke, ON M8W 1R3",
+    "phone": "(416) 255-4381",
+    "upcoming": true,
+    "private": false
+  },
+  {
+    "id": "2027-08-27",
+    "date": "2027-08-27",
+    "time": "7:00 PM",
+    "venue": "Royal Canadian Legion, Branch 101",
+    "city": "Etobicoke",
+    "address": "3850 Lake Shore Blvd W, Etobicoke, ON M8W 1R3",
+    "phone": "(416) 255-4381",
+    "upcoming": true,
+    "private": false
+  },
+  {
+    "id": "2027-11-05",
+    "date": "2027-11-05",
+    "time": "7:00 PM",
+    "venue": "Royal Canadian Legion, Branch 101",
+    "city": "Etobicoke",
+    "address": "3850 Lake Shore Blvd W, Etobicoke, ON M8W 1R3",
+    "phone": "(416) 255-4381",
+    "upcoming": true,
+    "private": false
+  },
+  {
     "id": "2026-02-06",
     "date": "2026-02-06",
     "time": "9:00 PM",
